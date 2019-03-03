@@ -22,6 +22,3 @@ Welcome to the libmsftband wiki!
 - Cortana
 - Firmware Update
 - And more!
-
-# Pages
-...
