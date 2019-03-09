@@ -7,18 +7,23 @@ Welcome to the libmsftband wiki!
 # Status
 ## Supported
 - Notifications (mostly)
-- Updating Weather App
+- Updating Weather tile
+- Updating Calendar tile
+- Call notifications (partially)
 - Setting/Getting time on device
-- Changing theme colors
+- Band personalization (images, theme colors)
+- Fetching and updating user profile
+- Bypassing OOBE screen
+- Fetching metrics/statistics for last activities
 - Recognizing actions done on device inside apps (pressing buttons on notifications, for example)
 
 ## Not supported
-- Changing theme background
-- Listing and managing tiles
 - OOBE (!!!)
-- Call notifications
 - Replying to texts
-- Calendar
 - Cortana
 - Firmware Update
+- Fitness plan
+- Keyboard support
+- Sensor log
+- Start strip management (adding/removing tiles, settings etc.)
 - And more!
