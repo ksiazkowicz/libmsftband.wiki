@@ -4,7 +4,7 @@
 ## Description
 Calendar app can hold up to 8 upcoming events, display them and send notifications about them.
 
-## Calendar Event
+## Calendar Event (Cargo)
 Calendar event is a special kind of push notification with `CalendarEventAdd` flag (16) and following data.
 
 |Position|Contents|Format|
@@ -37,6 +37,9 @@ Event category can have one of these values:
 |0|No Special Formatting|
 |1|Cancelled|
 |2|Microsoft Health event|
+
+## Calendar Event (Envoy)
+TODO: add support for Envoy calendar events as it's completely different (uses protobuff).
 
 ## Sync flow
 1. Phone asks Band to clear tile by sending `CargoNotification` command with `GenericClearTile` (there is also `CalendarClear`, not sure what's the difference really) flag and Calendar app's GUID as payload.
